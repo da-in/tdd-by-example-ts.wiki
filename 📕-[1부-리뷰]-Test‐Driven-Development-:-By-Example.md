@@ -1,5 +1,3 @@
-Welcome to the tdd-challenge wiki!
-
 ## Test-Driven Development : By Example
 
 ### 2023-09-07 (서문, 1장 ~51p)
